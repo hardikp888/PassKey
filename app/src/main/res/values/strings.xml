@@ -1,0 +1,53 @@
+<resources>
+    <string name="app_name">PassKey</string>
+    <string name="hint_title">Title</string>
+    <string name="hint_username">Username(Optional)</string>
+    <string name="hint_password">Password</string>
+    <string name="hint_confirm_password">Confirm Password</string>
+    <string name="save">save</string>
+
+    <string name="went_wrong">Something went wrong verify your settin</string>
+    <string name="empty_credentials">"No credentials are available\nPlease add your credentials"</string>
+
+    <string name="credential_details">Credential Details</string>
+
+
+    <string name="next">NEXT</string>
+    <string name="skip">SKIP</string>
+    <string name="start">GOT IT</string>
+
+    <string name="slide_1_title">Manage Credentials</string>
+    <string name="slide_1_desc">Now no need to remember your password and credentials.Simplest and most secure application to manage your password with your finger</string>
+
+    <string name="slide_2_title">Secure Storage</string>
+    <string name="slide_2_desc">All your data will be store in your device in encrypted form.</string>
+
+    <string name="slide_3_title">Easy To Use</string>
+    <string name="slide_3_desc">Very simple application to use.Within few clicks you can manage your data.</string>
+
+    <string name="slide_4_title">Most Secure</string>
+    <string name="slide_4_desc">The most secure application to manage your credentials with biometric authentication.All data will be encrypted with most secure algorithm.</string>
+
+    <string name="app_ad_id">ca-app-pub-8269394523688706~1892304744</string>
+    <string name="banner_home_footer">ca-app-pub-8269394523688706/6610456562</string>
+    <!--<string name="test_banner">ca-app-pub-3940256099942544/6300978111</string>-->
+    <string name="banner_add_edit_footer">ca-app-pub-8269394523688706/7462419520</string>
+
+
+    <string name="app_description">Annoyed of forgetting your username/passwords for hundreds of services and apps?
+        PassKey is the best solution for you!
+        PassKey simple and secure passwords management application.With you can store you personal credetials.
+        Those credetials will be store in your device only.To access your credetials you will required secure authentication like fingerprint,pattern,PIN face facerecognizer etc.
+        - Securely store passwords in your encrypted vault.
+        - Your all data will be remain in your device only.
+        - Password will be accesible only after secure authentication.</string>
+    <string name="password">Password</string>
+
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="rate_us">Rate Us</string>
+    <string name="feature_request">Feature Request</string>
+    <string name="feature_request_des">Suggest a feature for this application, that will be add-on for you to utilise this application more.</string>
+
+
+</resources>
