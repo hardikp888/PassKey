@@ -1,6 +1,5 @@
 package com.hardik.passkey.view.adapter
 
-import android.annotation.SuppressLint
 import android.content.Context
 import android.view.LayoutInflater
 import android.view.View
@@ -12,7 +11,7 @@ import android.widget.TextView
 import com.hardik.passkey.R
 import com.hardik.passkey.model.Portal
 
-class PortalAutoCompletAdapter(context: Context?, list: ArrayList<Portal>) : ArrayAdapter<Portal>(context, 0, list) {
+class PortalAutoCompletAdapter(context: Context?, list: ArrayList<Portal>) : ArrayAdapter<Portal>(context!!, 0, list) {
 
     var mPortalList: ArrayList<Portal>? = null
 
@@ -28,9 +27,7 @@ class PortalAutoCompletAdapter(context: Context?, list: ArrayList<Portal>) : Arr
         return PortalFilter(this, mPortalList)
     }
 
-    @SuppressLint("ViewHolder")
-    override fun getView(position: Int, convertView: View?, parent: ViewGroup?): View {
-
+    override fun getView(position: Int, convertView: View?, parent: ViewGroup): View {
         val portal: Portal = mPortalList?.get(position) ?: Portal(0, "", 0)
 
         var view: View = LayoutInflater.from(parent?.context).inflate(R.layout.adapter_portal, parent, false)

@@ -12,10 +12,10 @@
         android:label="@string/app_name"
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
-        android:theme="@style/AppTheme">
-        <activity android:name=".FeatureRequestActivity"></activity>
+        android:theme="@style/PassKeyTheme">
+        <activity android:name=".FeatureRequestActivity" />
         <activity
-            android:name=".view.SplashActivity"
+            android:name=".ui.MainActivity"
             android:screenOrientation="portrait">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
