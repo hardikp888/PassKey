@@ -8,15 +8,12 @@ import android.widget.TextView
 import androidx.appcompat.app.AppCompatActivity
 import androidx.appcompat.widget.Toolbar
 import androidx.lifecycle.ViewModelProviders
-import com.google.android.material.snackbar.Snackbar
 import com.hardik.passkey.R
 import com.hardik.passkey.model.Utils
 import com.hardik.passkey.view.adapter.PortalAutoCompletAdapter
 import com.hardik.passkey.viewmodel.AddEditPassKeyViewModel
 import com.hardik.repository.database.model.PassKey
 import kotlinx.android.synthetic.main.activity_add_edit_pass_key.*
-import java.text.SimpleDateFormat
-import java.util.*
 
 
 class AddEditPassKeyActivity : AppCompatActivity() {
@@ -49,7 +46,7 @@ class AddEditPassKeyActivity : AppCompatActivity() {
         fab_delete.setOnClickListener { onDeleteClick(mPassKey) }
         fab_edit.setOnClickListener { onEditClick(mPassKey) }
 
-        val adapter = PortalAutoCompletAdapter(this, Utils().getPortals())
+        val adapter = PortalAutoCompletAdapter(this, Utils.getPortals())
         edtxt_title.run {
             setAdapter(adapter)
             onItemClickListener = AdapterView.OnItemClickListener { _, view, _, _ ->
@@ -80,7 +77,7 @@ class AddEditPassKeyActivity : AppCompatActivity() {
         fab_save.visibility = View.GONE
         fab_edit.visibility = View.VISIBLE
 
-        passKey.image = Utils().loadPortals()[passKey.title?.trim()?.toLowerCase()]
+        passKey.image = Utils.loadPortals()[passKey.title?.trim()?.toLowerCase()]
                 ?: R.drawable.ic_key
         img_category.setImageResource(passKey.image)
 
@@ -95,7 +92,7 @@ class AddEditPassKeyActivity : AppCompatActivity() {
 
     private fun onSaveClick(view: View) {
 
-        val passkey = PassKey()
+        /*val passkey = PassKey()
         passkey.title = edtxt_title!!.text.toString()
         passkey.username = edtxt_username.text.toString()
         passkey.password = edtxt_password!!.text.toString()
@@ -119,7 +116,7 @@ class AddEditPassKeyActivity : AppCompatActivity() {
             finish()
         } else {
             Snackbar.make(view, "You have inserted invalid values", Snackbar.LENGTH_LONG).show()
-        }
+        }*/
 
 
     }
@@ -172,7 +169,7 @@ class AddEditPassKeyActivity : AppCompatActivity() {
     private fun onPortalListClick(view: View) {
         edtxt_title?.setText(view.findViewById<TextView>(R.id.txt_portal).text)
 
-        val image: Int = Utils().loadPortals()[edtxt_title?.text.toString()]
+        val image: Int = Utils.loadPortals()[edtxt_title?.text.toString()]
                 ?: R.drawable.ic_key
         img_category?.setImageResource(image)
     }

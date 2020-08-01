@@ -2,7 +2,7 @@ package com.hardik.passkey.model
 
 import com.hardik.passkey.R
 
-class Utils {
+object Utils {
 
     fun getPortals(): ArrayList<Portal> {
         val list: ArrayList<Portal> = ArrayList()
@@ -121,23 +121,26 @@ class Utils {
         list.add(Portal(113, "w3c", R.drawable.w3c))
         list.add(Portal(114, "wechat", R.drawable.wechat))
         list.add(Portal(115, "wifi", R.drawable.wifi))
-        list.add(Portal(116, "wikipedia", R.drawable.wikipedia))
-        list.add(Portal(117, "windows", R.drawable.windows))
-        list.add(Portal(118, "wire", R.drawable.wire))
-        list.add(Portal(119, "wordpress", R.drawable.wordpress))
-        list.add(Portal(120, "workato", R.drawable.workato))
-        list.add(Portal(121, "yammer", R.drawable.yammer))
-        list.add(Portal(122, "yarn", R.drawable.yarn))
-        list.add(Portal(123, "yelp", R.drawable.yelp))
-        list.add(Portal(124, "youtube", R.drawable.youtube))
-        list.add(Portal(125, "yubico", R.drawable.yubico))
+        list.add(Portal(116, "Wikipedia", R.drawable.wikipedia))
+        list.add(Portal(117, "Windows", R.drawable.windows))
+        list.add(Portal(118, "Wire", R.drawable.wire))
+        list.add(Portal(119, "Wordpress", R.drawable.wordpress))
+        list.add(Portal(120, "Workato", R.drawable.workato))
+        list.add(Portal(121, "Yammer", R.drawable.yammer))
+        list.add(Portal(122, "Yarn", R.drawable.yarn))
+        list.add(Portal(123, "Yelp", R.drawable.yelp))
+        list.add(Portal(124, "Youtube", R.drawable.youtube))
+        list.add(Portal(125, "Yubico", R.drawable.yubico))
         list.add(Portal(126, "Ameren", R.mipmap.ic_ameren))
         list.add(Portal(127, "Computer", R.drawable.computer))
         list.add(Portal(128, "Pc", R.drawable.computer))
-        list.add(Portal(129, "microsoft", R.drawable.microsoft))
+        list.add(Portal(129, "Microsoft", R.drawable.microsoft))
         list.add(Portal(130, "msn", R.drawable.msn))
-        list.add(Portal(131, "xfinity", R.drawable.xfinity))
+        list.add(Portal(131, "Xfinity", R.drawable.xfinity))
         list.add(Portal(132, "Credit Karma", R.mipmap.credit_karma))
+        list.add(Portal(133, "Adidas", R.drawable.ic_adidas))
+        list.add(Portal(134, "Google Play", R.drawable.ic_google_play))
+
         return list
     }
 

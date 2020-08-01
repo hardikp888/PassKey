@@ -3,7 +3,6 @@ package com.hardik.passkey.view
 import android.content.Intent
 import android.net.Uri
 import android.os.Bundle
-import android.util.Log
 import android.view.Menu
 import android.view.MenuItem
 import android.view.View.GONE
@@ -11,7 +10,6 @@ import android.view.View.VISIBLE
 import android.widget.Toast
 import androidx.appcompat.app.AppCompatActivity
 import androidx.appcompat.widget.Toolbar
-import androidx.core.view.get
 import androidx.lifecycle.Observer
 import androidx.lifecycle.ViewModelProviders
 import androidx.recyclerview.widget.LinearLayoutManager
@@ -69,11 +67,11 @@ class HomeActivity : AppCompatActivity() {
 
     override fun onOptionsItemSelected(item: MenuItem?): Boolean {
 
-        when (item?.itemId) {
+        /*when (item?.itemId) {
             R.id.menu_rate -> launchPlayStore()
             R.id.menu_feature_request -> launchFeatureRequest()
             else -> Log.d("Home", "Invalid request")
-        }
+        }*/
         return true
     }
 

@@ -11,9 +11,9 @@ open class BaseViewModel : AndroidViewModel {
 
     constructor(application: Application) : super(application)
 
-    init {
+    /*init {
         mDatabase = PassKeyDatabase.getInstance(getApplication())
-    }
+    }*/
 
 
 }
