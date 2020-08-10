@@ -55,5 +55,6 @@
     <string name="feature_request_des">Suggest a feature for this application, that will be add-on for you to utilise this application more.</string>
     <string name="search">Search</string>
     <string name="category">Category(Optional)</string>
+    <string name="user_name">"User name : "</string>
 
 </resources>

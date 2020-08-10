@@ -34,6 +34,8 @@ class PassKeyAdapter(private val context: Context) : RecyclerView.Adapter<PassKe
         holder.binding.apply {
             txtTitle.text = passKey.title
             imgPasskeyCategory.setImageResource(passKey.image)
+            txtUsername.text = context.getString(R.string.user_name).plus(passKey.username)
+            edtxtPassword.setText(passKey.password)
 
             root.setOnClickListener {
                 val viewIntent = Intent(context, AddEditPassKeyActivity::class.java)

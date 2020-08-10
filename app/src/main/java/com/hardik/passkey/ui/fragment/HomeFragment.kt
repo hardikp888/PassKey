@@ -49,7 +49,5 @@ class HomeFragment : Fragment() {
         viewModel.mLivePassKey.observe(viewLifecycleOwner, Observer {
             passkeyAdapter.setPassKeys(it)
         })
-
     }
-
 }

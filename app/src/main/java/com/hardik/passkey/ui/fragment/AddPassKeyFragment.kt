@@ -63,7 +63,6 @@ class AddPassKeyFragment : Fragment(), View.OnFocusChangeListener {
         val userName = binding.edtxtUsername.text.toString()
         val password = binding.edtxtPassword.text.toString()
         val conformPassword = binding.edtxtConfirmPassword.text.toString()
-        val category = binding.edtxtCategory.text.toString()
 
         //Validate Data
         if (title.isBlank()) {

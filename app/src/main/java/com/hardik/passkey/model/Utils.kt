@@ -140,6 +140,20 @@ object Utils {
         list.add(Portal(132, "Credit Karma", R.mipmap.credit_karma))
         list.add(Portal(133, "Adidas", R.drawable.ic_adidas))
         list.add(Portal(134, "Google Play", R.drawable.ic_google_play))
+        list.add(Portal(135, "South India Bank", R.drawable.ic_south_indian_bank))
+        list.add(Portal(136, "Admob", R.mipmap.ic_admob))
+        list.add(Portal(137, "Adobe", R.mipmap.ic_adobe))
+        list.add(Portal(138, "AIA SG", R.mipmap.ic_aia_sg))
+        list.add(Portal(139, "Alaska Air", R.mipmap.ic_alaska_air))
+        list.add(Portal(140, "AliExpress", R.mipmap.ic_aliexpress))
+        list.add(Portal(141, "Asia Miles", R.mipmap.ic_asiamiles))
+        list.add(Portal(142, "Best Buy", R.drawable.ic_best_buy))
+        list.add(Portal(143, "UPI/BHIM", R.mipmap.ic_upi))
+        list.add(Portal(144, "Capital One", R.mipmap.ic_capital_one))
+        list.add(Portal(145, "Citi Bank", R.mipmap.ic_citi_bank))
+        list.add(Portal(146, "City Of Lawrence", R.mipmap.ic_city_of_lawrence))
+        list.add(Portal(147, "Coursera", R.mipmap.ic_coursera))
+
 
         return list
     }
@@ -278,6 +292,21 @@ object Utils {
         portals["msn"] = R.drawable.msn
         portals["xfinity"] = R.drawable.xfinity
         portals["Credit Karma"] = R.mipmap.credit_karma
+        portals["Adidas"] = R.drawable.ic_adidas
+        portals["Google Play"] = R.drawable.ic_google_play
+        portals["South India Bank"] = R.drawable.ic_south_indian_bank
+        portals["Admob"] = R.mipmap.ic_admob
+        portals["Adobe"] = R.mipmap.ic_adobe
+        portals["AIA SG"] = R.mipmap.ic_aia_sg
+        portals["Alaska Air"] = R.mipmap.ic_alaska_air
+        portals["AliExpress"] = R.mipmap.ic_aliexpress
+        portals["Asia Miles"] = R.mipmap.ic_asiamiles
+        portals["Best Buy"] = R.drawable.ic_best_buy
+        portals["UPI/BHIM"] = R.mipmap.ic_upi
+        portals["Capital One"] = R.mipmap.ic_capital_one
+        portals["Citi Bank"] = R.mipmap.ic_citi_bank
+        portals["City Of Lawrence"] = R.mipmap.ic_city_of_lawrence
+        portals["Coursera"] = R.mipmap.ic_coursera
         return portals
     }
 
