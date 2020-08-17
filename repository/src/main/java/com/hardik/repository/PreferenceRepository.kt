@@ -5,7 +5,7 @@ import android.content.Context.MODE_PRIVATE
 import android.content.SharedPreferences
 import javax.inject.Inject
 
-private const val PREFERENCE_NAME = "passKeyPref"
+private const val PREFERENCE_NAME = "androidhive-welcome"
 private const val IS_FIRST_TIME_LAUNCH = "IsFirstTimeLaunch"
 
 class PreferenceRepository @Inject constructor(private val context: Context) {

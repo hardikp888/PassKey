@@ -10,7 +10,7 @@ import androidx.lifecycle.Observer
 import androidx.navigation.fragment.findNavController
 import com.hardik.passkey.R
 import com.hardik.passkey.databinding.FragmentHomeBinding
-import com.hardik.passkey.view.adapter.PassKeyAdapter
+import com.hardik.passkey.ui.adapter.PassKeyAdapter
 import com.hardik.passkey.viewmodel.HomeViewModel
 import com.hardik.repository.PreferenceRepository
 import dagger.hilt.android.AndroidEntryPoint

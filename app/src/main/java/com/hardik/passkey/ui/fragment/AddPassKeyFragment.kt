@@ -36,8 +36,6 @@ class AddPassKeyFragment : Fragment(), View.OnFocusChangeListener {
         clearError()
 
         initUI()
-
-
     }
 
     private fun initUI() {
@@ -50,6 +48,7 @@ class AddPassKeyFragment : Fragment(), View.OnFocusChangeListener {
         binding.fabSavePasskey.setOnClickListener {
             savePassKey()
         }
+        binding.toolbarAddPasskey.setNavigationOnClickListener { findNavController().popBackStack() }
     }
 
     private fun clearError() {
@@ -82,7 +81,8 @@ class AddPassKeyFragment : Fragment(), View.OnFocusChangeListener {
                 username = userName,
                 password = password,
                 confirmPassword = conformPassword,
-                time = DateUtils.getToday()
+                time = DateUtils.getToday(),
+                image = getImage(title)
         )
 
         viewModel.addPassKey(passkey)
@@ -96,6 +96,12 @@ class AddPassKeyFragment : Fragment(), View.OnFocusChangeListener {
                 (it as TextInputLayout).error = null
             }
         }
+    }
+
+    private fun getImage(title: String): Int {
+        val portal = Utils.getPortals().find { title.contains(it.title, true) }
+
+        return portal?.icon ?: R.mipmap.ic_password
     }
 
 

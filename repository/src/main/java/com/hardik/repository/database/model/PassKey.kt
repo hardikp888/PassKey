@@ -1,9 +1,11 @@
 package com.hardik.repository.database.model
 
+import android.os.Parcelable
 import androidx.room.Entity
 import androidx.room.PrimaryKey
+import kotlinx.android.parcel.Parcelize
 
-
+@Parcelize
 @Entity(tableName = "passkey")
 data class PassKey(
 
@@ -21,4 +23,4 @@ data class PassKey(
         var image: Int = 0,
 
         var time: String
-)
+) : Parcelable
