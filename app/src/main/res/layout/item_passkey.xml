@@ -41,6 +41,7 @@
             android:layout_height="wrap_content"
             android:layout_marginStart="16dp"
             android:layout_marginTop="4dp"
+            android:textColor="?colorOnSurface"
             app:layout_constraintStart_toEndOf="@id/img_passkey_category"
             app:layout_constraintTop_toBottomOf="@id/txt_title" />
 
@@ -58,6 +59,7 @@
             app:layout_constraintStart_toEndOf="@id/img_passkey_category"
             app:layout_constraintTop_toBottomOf="@id/txt_username"
             app:prefixText="Password : "
+            app:prefixTextColor="?colorOnSurface"
             app:prefixTextAppearance="?attr/textAppearanceSubtitle1">
 
             <com.google.android.material.textfield.TextInputEditText
@@ -67,8 +69,8 @@
                 android:enabled="false"
                 android:inputType="textPassword"
                 android:maxLines="1"
-                android:textAppearance="?attr/textAppearanceSubtitle1"
-                android:textColor="?colorPrimaryDark" />
+                android:textColor="?colorOnSurface"
+                android:textAppearance="?attr/textAppearanceSubtitle1" />
         </com.google.android.material.textfield.TextInputLayout>
 
 

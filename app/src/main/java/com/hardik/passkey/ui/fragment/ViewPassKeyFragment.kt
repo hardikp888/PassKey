@@ -51,6 +51,7 @@ class ViewPassKeyFragment : Fragment() {
 
         binding.imgTitle.setImageResource(getImage(args.passKey.title))
         binding.toolbarViewPasskey.setNavigationOnClickListener { findNavController().popBackStack() }
+        binding.toolbarViewPasskey.title = args.passKey.title
     }
 
     private fun getImage(title: String): Int {

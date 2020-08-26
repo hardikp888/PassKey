@@ -24,127 +24,143 @@
 
     </com.google.android.material.appbar.AppBarLayout>
 
-    <ImageButton
-        android:id="@+id/fab_edit"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_margin="16dp"
-        android:background="@android:color/transparent"
-        android:src="@drawable/ic_edit"
-        android:tint="@color/primaryColor"
-        app:fabSize="mini"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintTop_toBottomOf="@id/appbar_view_passkey" />
-
-
-    <ImageView
-        android:id="@+id/img_title"
-        android:layout_width="40dp"
-        android:layout_height="40dp"
-        android:layout_marginStart="16dp"
-        android:contentDescription="@string/hint_title"
-        android:src="@drawable/ic_google_play"
-        app:layout_constraintBottom_toBottomOf="@id/txt_title"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="@id/txt_title_label" />
-
-    <TextView
-        android:id="@+id/txt_title_label"
-        style="@style/TextAppearance.MaterialComponents.Button"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_marginStart="16dp"
-        android:text="@string/hint_title"
-        android:textAllCaps="true"
-        app:layout_constraintStart_toEndOf="@id/img_title"
-        app:layout_constraintTop_toBottomOf="@id/fab_edit" />
-
-    <TextView
-        android:id="@+id/txt_title"
-        style="@style/TextAppearance.MaterialComponents.Body1"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="4dp"
-        android:text="Facebook"
-        app:layout_constraintStart_toStartOf="@id/txt_title_label"
-        app:layout_constraintTop_toBottomOf="@id/txt_title_label" />
-
-
-    <View
-        android:id="@+id/divider"
+    <com.google.android.material.card.MaterialCardView
         android:layout_width="match_parent"
-        android:layout_height="0.5dp"
+        android:layout_height="wrap_content"
         android:layout_margin="16dp"
-        android:background="@color/primaryColor"
-        app:layout_constraintTop_toBottomOf="@id/txt_title" />
-
-
-    <ImageView
-        android:id="@+id/img_user_name"
-        android:layout_width="40dp"
-        android:layout_height="40dp"
-        android:layout_marginStart="16dp"
-        android:contentDescription="@string/user_name"
-        android:src="@drawable/ic_passkey_username"
-        app:layout_constraintBottom_toBottomOf="@id/txt_user_name"
+        app:cardCornerRadius="8dp"
+        app:cardElevation="8dp"
+        app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="@id/txt_user_name_label" />
+        app:layout_constraintTop_toBottomOf="@id/appbar_view_passkey">
 
-    <TextView
-        android:id="@+id/txt_user_name_label"
-        style="@style/TextAppearance.MaterialComponents.Button"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_marginStart="16dp"
-        android:layout_marginTop="24dp"
-        android:text="@string/user_name"
-        android:textAllCaps="true"
-        app:layout_constraintStart_toEndOf="@id/img_user_name"
-        app:layout_constraintTop_toBottomOf="@id/divider" />
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginStart="8dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginEnd="8dp"
+            android:layout_marginBottom="24dp">
 
-    <TextView
-        android:id="@+id/txt_user_name"
-        style="@style/TextAppearance.MaterialComponents.Body2"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="4dp"
-        android:text="hardikp888"
-        app:layout_constraintStart_toStartOf="@id/txt_user_name_label"
-        app:layout_constraintTop_toBottomOf="@id/txt_user_name_label" />
+            <ImageButton
+                android:id="@+id/fab_edit"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="16dp"
+                android:background="@android:color/transparent"
+                android:src="@drawable/ic_edit"
+                android:tint="@color/primaryColor"
+                app:fabSize="mini"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <ImageView
+                android:id="@+id/img_title"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_marginStart="16dp"
+                android:contentDescription="@string/hint_title"
+                android:src="@drawable/ic_google_play"
+                app:layout_constraintBottom_toBottomOf="@id/txt_title"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
 
 
-    <ImageView
-        android:id="@+id/img_user_password"
-        android:layout_width="40dp"
-        android:layout_height="40dp"
-        android:layout_marginStart="16dp"
-        android:contentDescription="@string/password"
-        android:src="@drawable/ic_passkey_password"
-        app:layout_constraintBottom_toBottomOf="@id/txt_user_password"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="@id/txt_user_password_label" />
+            <TextView
+                android:id="@+id/txt_title"
+                style="@style/TextAppearance.MaterialComponents.Headline6"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="16dp"
+                android:text="Facebook"
+                app:layout_constraintBottom_toBottomOf="@id/img_title"
+                app:layout_constraintStart_toEndOf="@id/img_title"
+                app:layout_constraintTop_toTopOf="@id/img_title" />
 
-    <TextView
-        android:id="@+id/txt_user_password_label"
-        style="@style/TextAppearance.MaterialComponents.Button"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_marginStart="16dp"
-        android:layout_marginTop="16dp"
-        android:text="@string/password"
-        android:textAllCaps="true"
-        app:layout_constraintStart_toEndOf="@id/img_user_password"
-        app:layout_constraintTop_toBottomOf="@id/txt_user_name" />
 
-    <TextView
-        android:id="@+id/txt_user_password"
-        style="@style/TextAppearance.MaterialComponents.Body2"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="4dp"
-        android:text="hardikp888"
-        app:layout_constraintStart_toStartOf="@id/txt_user_password_label"
-        app:layout_constraintTop_toBottomOf="@id/txt_user_password_label" />
+            <View
+                android:id="@+id/divider"
+                android:layout_width="match_parent"
+                android:layout_height="0.5dp"
+                android:layout_marginStart="8dp"
+                android:layout_marginTop="20dp"
+                android:layout_marginEnd="8dp"
+                android:background="@android:color/darker_gray"
+                app:layout_constraintTop_toBottomOf="@id/txt_title" />
+
+
+            <ImageView
+                android:id="@+id/img_user_name"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_marginStart="16dp"
+                android:contentDescription="@string/user_name"
+                android:src="@drawable/ic_passkey_username"
+                android:tint="@color/primaryColor"
+                app:layout_constraintBottom_toBottomOf="@id/txt_user_name"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="@id/txt_user_name_label" />
+
+            <TextView
+                android:id="@+id/txt_user_name_label"
+                style="@style/TextAppearance.MaterialComponents.Button"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="16dp"
+                android:layout_marginTop="24dp"
+                android:text="@string/user_name"
+                android:textAllCaps="true"
+                app:layout_constraintStart_toEndOf="@id/img_user_name"
+                app:layout_constraintTop_toBottomOf="@id/divider" />
+
+            <TextView
+                android:id="@+id/txt_user_name"
+                style="@style/TextAppearance.MaterialComponents.Body2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="hardikp888"
+                app:layout_constraintStart_toStartOf="@id/txt_user_name_label"
+                app:layout_constraintTop_toBottomOf="@id/txt_user_name_label" />
+
+
+            <ImageView
+                android:id="@+id/img_user_password"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_marginStart="16dp"
+                android:contentDescription="@string/password"
+                android:src="@drawable/ic_passkey_password"
+                android:tint="@color/primaryColor"
+                app:layout_constraintBottom_toBottomOf="@id/txt_user_password"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="@id/txt_user_password_label" />
+
+            <TextView
+                android:id="@+id/txt_user_password_label"
+                style="@style/TextAppearance.MaterialComponents.Button"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="16dp"
+                android:layout_marginTop="16dp"
+                android:text="@string/password"
+                android:textAllCaps="true"
+                app:layout_constraintStart_toEndOf="@id/img_user_password"
+                app:layout_constraintTop_toBottomOf="@id/txt_user_name" />
+
+            <TextView
+                android:id="@+id/txt_user_password"
+                style="@style/TextAppearance.MaterialComponents.Body2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="hardikp888"
+                app:layout_constraintStart_toStartOf="@id/txt_user_password_label"
+                app:layout_constraintTop_toBottomOf="@id/txt_user_password_label" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </com.google.android.material.card.MaterialCardView>
+
 
     <com.google.android.material.floatingactionbutton.FloatingActionButton
         android:id="@+id/fab_delete"
